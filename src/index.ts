@@ -12,7 +12,8 @@ import { Env, ChatMessage } from "./types";
 // Model ID for Workers AI model
 // https://developers.cloudflare.com/workers-ai/models/
 // original const MODEL_ID = "@cf/meta/llama-3.1-8b-instruct-fp8";
-const MODEL_ID = "@cf/meta/llama-3.1-8b-instruct-fast"; // or @cf/google/gemma-4-26b-a4b-it
+// const MODEL_ID = "@cf/meta/llama-3.1-8b-instruct-fast"; // or @cf/google/gemma-4-26b-a4b-it
+const MODEL_ID = "@cf/google/gemma-4-26b-a4b-it";
 
 
 // Default system prompt
